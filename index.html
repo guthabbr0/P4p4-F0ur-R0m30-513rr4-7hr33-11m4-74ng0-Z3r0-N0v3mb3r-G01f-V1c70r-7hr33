@@ -96,7 +96,7 @@
                         }
                         // If not a GitHub Pages URL or parsing fails, keep the original hardcoded link
                     } catch (error) {
-                        console.error('Error updating GitHub link:', error);
+                        console.warn('Could not update GitHub link:', error);
                         // Fallback: keep the original hardcoded link
                     }
                 }
